@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+src/config.py
+outputs/
+data/
+*.gdb/
+*.parquet
+checkpoints/
+staging/
+logs/
+credentials*
+token*
+secret*

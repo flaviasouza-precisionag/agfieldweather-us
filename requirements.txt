@@ -1,0 +1,9 @@
+earthengine-api
+geopandas
+pandas
+requests
+google-auth
+tqdm
+pyarrow
+pyogrio
+shapely

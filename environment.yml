@@ -1,0 +1,16 @@
+name: agfieldweather-us
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - geopandas
+  - pandas
+  - requests
+  - tqdm
+  - pyarrow
+  - pyogrio
+  - shapely
+  - pip
+  - pip:
+      - earthengine-api
+      - google-auth

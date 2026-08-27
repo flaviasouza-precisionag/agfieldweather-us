@@ -1,0 +1,2 @@
+Field_ID,year,window_end_date,tmean_5d_avg_c,tmin_5d_avg_c,tmax_5d_avg_c,precip_5d_total_mm,srad_5d_total_mj_m2,vpd_5d_avg_kpa,eto_5d_total_mm,eta_5d_total_mm
+F001,2026,2026-01-05,13.42,7.15,19.69,0.0,11.28,0.6,2.32,1.21

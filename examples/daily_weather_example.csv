@@ -1,0 +1,3 @@
+Field_ID,year,date,tmin_c,tmax_c,tmean_c,precip_mm,srad_mj_m2_day,vpd_kpa,eto_mm_day,eta_mm_day
+F001,2026,2026-01-01,5.55,17.75,11.65,0.0,11.76,0.77,2.6,1.47
+F001,2026,2026-01-02,13.95,25.45,19.7,0.0,9.99,0.99,3.7,0.74
